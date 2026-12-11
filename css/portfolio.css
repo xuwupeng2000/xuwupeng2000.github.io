@@ -212,12 +212,22 @@ body {
 .project-itch {
   display: block;
   width: 100%;
-  max-width: 360px;
-  height: 167px;
+  max-width: 600px;
+  height: 165px;
   align-self: center;
   margin-top: 8px;
   border: 0;
   border-radius: 6px;
+}
+
+@media (min-width: 1080px) {
+  .project-card-dark {
+    grid-template-columns: minmax(0, 1fr) minmax(0, min(62%, 650px));
+  }
+
+  .project-card-dark .project-copy {
+    padding-inline: 25px;
+  }
 }
 
 .portfolio-music-video {
