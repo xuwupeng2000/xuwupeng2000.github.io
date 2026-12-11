@@ -92,6 +92,7 @@ body {
 }
 
 .portfolio-projects h2,
+.portfolio-music-video h2,
 .experience-title {
   font-size: 2.6rem;
   font-weight: 650;
@@ -131,9 +132,17 @@ body {
   object-fit: contain;
 }
 
-.project-image-race {
+.project-short {
+  display: grid;
+  place-items: center;
   background: #0b0e14;
-  object-fit: cover;
+}
+
+.project-short iframe {
+  display: block;
+  width: 56.25%;
+  height: 100%;
+  border: 0;
 }
 
 .project-image-flower {
@@ -185,6 +194,38 @@ body {
 
 .project-copy a {
   margin-top: 6px;
+}
+
+.project-itch {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  height: 167px;
+  align-self: center;
+  margin-top: 8px;
+  border: 0;
+  border-radius: 6px;
+}
+
+.portfolio-music-video {
+  padding: 40px 0 0;
+}
+
+.portfolio-music-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 6px;
+  background: #071b2b;
+}
+
+.portfolio-music-video > a {
+  display: inline-block;
+  margin-top: 8px;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 #experience {
