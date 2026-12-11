@@ -189,6 +189,7 @@ body {
 
 #experience {
   padding-top: 48px;
+  padding-bottom: max(64px, 52vh);
 }
 
 .experience-title {
