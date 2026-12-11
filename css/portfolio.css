@@ -134,15 +134,22 @@ body {
 
 .project-short {
   display: grid;
-  place-items: center;
+  aspect-ratio: 9 / 16;
+  align-self: center;
   background: #0b0e14;
 }
 
 .project-short iframe {
   display: block;
-  width: 56.25%;
+  width: 100%;
   height: 100%;
   border: 0;
+}
+
+@media (min-width: 651px) {
+  .project-card-dark {
+    grid-template-columns: minmax(0, clamp(240px, 43vw, 400px)) minmax(0, 1fr);
+  }
 }
 
 .project-image-flower {
